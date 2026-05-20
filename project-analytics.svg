@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 338" width="600" height="338">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#060810"/>
+      <stop offset="100%" style="stop-color:#0d1117"/>
+    </linearGradient>
+    <linearGradient id="bar1" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#06B6D4;stop-opacity:1"/>
+      <stop offset="100%" style="stop-color:#06B6D4;stop-opacity:0.3"/>
+    </linearGradient>
+    <linearGradient id="bar2" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#3B82F6;stop-opacity:1"/>
+      <stop offset="100%" style="stop-color:#3B82F6;stop-opacity:0.3"/>
+    </linearGradient>
+    <linearGradient id="line" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#06B6D4"/>
+      <stop offset="100%" style="stop-color:#818CF8"/>
+    </linearGradient>
+    <filter id="glow">
+      <feGaussianBlur stdDeviation="3" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <!-- Background -->
+  <rect width="600" height="338" fill="url(#bg)"/>
+  <!-- Grid lines -->
+  <line x1="80" y1="50" x2="80" y2="260" stroke="#1E293B" stroke-width="1"/>
+  <line x1="80" y1="260" x2="560" y2="260" stroke="#1E293B" stroke-width="1"/>
+  <line x1="80" y1="210" x2="560" y2="210" stroke="#1E293B" stroke-width="0.5" stroke-dasharray="4,4"/>
+  <line x1="80" y1="160" x2="560" y2="160" stroke="#1E293B" stroke-width="0.5" stroke-dasharray="4,4"/>
+  <line x1="80" y1="110" x2="560" y2="110" stroke="#1E293B" stroke-width="0.5" stroke-dasharray="4,4"/>
+  <!-- Bars -->
+  <rect x="110" y="140" width="40" height="120" fill="url(#bar1)" rx="4"/>
+  <rect x="190" y="100" width="40" height="160" fill="url(#bar2)" rx="4"/>
+  <rect x="270" y="80"  width="40" height="180" fill="url(#bar1)" rx="4"/>
+  <rect x="350" y="120" width="40" height="140" fill="url(#bar2)" rx="4"/>
+  <rect x="430" y="70"  width="40" height="190" fill="url(#bar1)" rx="4"/>
+  <rect x="510" y="90"  width="40" height="170" fill="url(#bar2)" rx="4"/>
+  <!-- Trend line -->
+  <polyline points="130,145 210,105 290,85 370,125 450,75 530,92"
+    fill="none" stroke="url(#line)" stroke-width="2.5" stroke-linecap="round"
+    filter="url(#glow)"/>
+  <!-- Dots on line -->
+  <circle cx="130" cy="145" r="4" fill="#06B6D4" filter="url(#glow)"/>
+  <circle cx="210" cy="105" r="4" fill="#06B6D4" filter="url(#glow)"/>
+  <circle cx="290" cy="85"  r="4" fill="#06B6D4" filter="url(#glow)"/>
+  <circle cx="370" cy="125" r="4" fill="#3B82F6" filter="url(#glow)"/>
+  <circle cx="450" cy="75"  r="4" fill="#3B82F6" filter="url(#glow)"/>
+  <circle cx="530" cy="92"  r="4" fill="#818CF8" filter="url(#glow)"/>
+  <!-- Labels -->
+  <text x="30" y="270" font-family="JetBrains Mono, monospace" font-size="9" fill="#4A5568" letter-spacing="1">FINANCIAL ANALYTICS</text>
+  <text x="480" y="45" font-family="JetBrains Mono, monospace" font-size="10" fill="#06B6D4">+24.6%</text>
+  <!-- Particles -->
+  <circle cx="30"  cy="30"  r="1.5" fill="#06B6D4" opacity="0.4"/>
+  <circle cx="570" cy="310" r="1"   fill="#3B82F6" opacity="0.3"/>
+  <circle cx="300" cy="20"  r="1"   fill="#818CF8" opacity="0.4"/>
+</svg>

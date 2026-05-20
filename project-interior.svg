@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 338" width="600" height="338">
+  <defs>
+    <linearGradient id="bg2" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#060810"/>
+      <stop offset="100%" style="stop-color:#0a0f1e"/>
+    </linearGradient>
+    <linearGradient id="floor" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#0d1117"/>
+      <stop offset="100%" style="stop-color:#060810"/>
+    </linearGradient>
+    <filter id="g2">
+      <feGaussianBlur stdDeviation="4" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <rect width="600" height="338" fill="url(#bg2)"/>
+  <!-- Room perspective floor -->
+  <polygon points="0,338 600,338 480,180 120,180" fill="#0d1117" opacity="0.8"/>
+  <!-- Left wall -->
+  <polygon points="0,0 120,180 0,338" fill="#0a0f1a" opacity="0.9"/>
+  <!-- Right wall -->
+  <polygon points="600,0 480,180 600,338" fill="#080c18" opacity="0.9"/>
+  <!-- Back wall -->
+  <polygon points="0,0 600,0 480,180 120,180" fill="#0d1117" opacity="0.6"/>
+  <!-- Grid on floor -->
+  <line x1="180" y1="338" x2="225" y2="180" stroke="#06B6D4" stroke-width="0.4" opacity="0.2"/>
+  <line x1="300" y1="338" x2="300" y2="180" stroke="#06B6D4" stroke-width="0.4" opacity="0.2"/>
+  <line x1="420" y1="338" x2="375" y2="180" stroke="#06B6D4" stroke-width="0.4" opacity="0.2"/>
+  <!-- Furniture wireframes -->
+  <!-- Sofa -->
+  <rect x="160" y="220" width="140" height="60" fill="none" stroke="#3B82F6" stroke-width="1" opacity="0.6"/>
+  <rect x="155" y="215" width="150" height="20" fill="none" stroke="#3B82F6" stroke-width="1" opacity="0.4"/>
+  <!-- Table -->
+  <rect x="240" y="200" width="80" height="10" fill="none" stroke="#06B6D4" stroke-width="1" opacity="0.7"/>
+  <line x1="250" y1="210" x2="250" y2="230" stroke="#06B6D4" stroke-width="1" opacity="0.5"/>
+  <line x1="310" y1="210" x2="310" y2="230" stroke="#06B6D4" stroke-width="1" opacity="0.5"/>
+  <!-- Accent glow -->
+  <ellipse cx="300" cy="180" rx="80" ry="20" fill="#06B6D4" opacity="0.04" filter="url(#g2)"/>
+  <!-- Tag -->
+  <rect x="380" y="60" width="170" height="50" rx="6" fill="#0d1117" stroke="#06B6D4" stroke-width="0.5" opacity="0.8"/>
+  <text x="395" y="81"  font-family="JetBrains Mono, monospace" font-size="8"  fill="#4A5568" letter-spacing="1">LAYOUTS MANAGED</text>
+  <text x="395" y="100" font-family="JetBrains Mono, monospace" font-size="18" fill="#06B6D4" font-weight="bold">200+</text>
+  <!-- Research badge -->
+  <rect x="30" y="30" width="160" height="28" rx="14" fill="#06B6D4" opacity="0.12" stroke="#06B6D4" stroke-width="0.5"/>
+  <text x="45" y="49" font-family="JetBrains Mono, monospace" font-size="9" fill="#06B6D4" letter-spacing="1">RESEARCH PUBLISHED</text>
+</svg>

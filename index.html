@@ -1,0 +1,512 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Himanshu Attarde — MBA Finance Candidate at JBIMS Mumbai. Bridging Technology, Finance, and Business Strategy." />
+  <meta property="og:title" content="Himanshu Attarde | Finance & Technology" />
+  <meta property="og:description" content="Bridging Technology, Finance, and Business Strategy." />
+  <meta property="og:type" content="website" />
+  <title>Himanshu Attarde | Finance & Technology</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='8' fill='%23060810'/><text x='50%' y='58%' dominant-baseline='middle' text-anchor='middle' font-family='sans-serif' font-weight='700' font-size='18' fill='%2306B6D4'>H</text></svg>" />
+  <link rel="stylesheet" href="css/main.css" />
+</head>
+<body>
+
+  <div id="scroll-progress" aria-hidden="true"></div>
+  <div class="cursor-dot"  id="cursor-dot"  aria-hidden="true"></div>
+  <div class="cursor-ring" id="cursor-ring" aria-hidden="true"></div>
+
+  <!-- PRELOADER -->
+  <div id="preloader" role="status" aria-label="Loading portfolio">
+    <p class="preloader__name">HIMANSHU ATTARDE</p>
+    <div class="preloader__bar-wrap"><div class="preloader__bar" id="preloader-bar"></div></div>
+    <p class="preloader__count" id="preloader-count">0%</p>
+  </div>
+
+  <canvas id="bg-canvas" aria-hidden="true"></canvas>
+
+  <!-- NAVBAR -->
+  <nav id="navbar" role="navigation" aria-label="Main navigation">
+    <div class="container navbar__inner">
+      <a href="#hero" class="navbar__logo" aria-label="Home">H.<span>A</span></a>
+      <ul class="navbar__links" role="list">
+        <li><a href="#about"    data-nav="about">About</a></li>
+        <li><a href="#services" data-nav="services">Skills</a></li>
+        <li><a href="#timeline" data-nav="timeline">Journey</a></li>
+        <li><a href="#projects" data-nav="projects">Projects</a></li>
+        <li><a href="#contact"  data-nav="contact">Contact</a></li>
+      </ul>
+      <a href="assets/Himanshu_Resume.pdf" target="_blank" rel="noopener noreferrer" class="navbar__cta">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7,10 12,15 17,10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+        Resume
+      </a>
+      <button class="navbar__hamburger" id="hamburger" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <nav class="navbar__mobile-menu" id="mobile-menu" role="dialog" aria-label="Mobile navigation" aria-modal="true">
+    <a href="#about"    onclick="closeMobileMenu()">About</a>
+    <a href="#services" onclick="closeMobileMenu()">Skills</a>
+    <a href="#timeline" onclick="closeMobileMenu()">Journey</a>
+    <a href="#projects" onclick="closeMobileMenu()">Projects</a>
+    <a href="#contact"  onclick="closeMobileMenu()">Contact</a>
+  </nav>
+
+  <main id="main-content">
+
+    <!-- ═══════════════ HERO ═══════════════ -->
+    <section id="hero" aria-label="Introduction">
+      <div class="hero__glow" aria-hidden="true"></div>
+      <div class="container hero__content">
+        <p class="hero__eyebrow">
+          <span class="hero__eyebrow-dot" aria-hidden="true"></span>
+          MBA Candidate &middot; JBIMS Mumbai &middot; Finance Specialisation
+        </p>
+        <h1 class="hero__name">
+          Himanshu<br/><span class="accent-line">Attarde.</span>
+        </h1>
+        <p class="hero__tagline">
+          <strong>Bridging Technology, Finance</strong><br/>and Business Strategy.
+        </p>
+        <div class="hero__typing-wrap" aria-live="polite">
+          <span class="hero__typing-label">Currently:</span>
+          <span class="hero__typing-text" id="typing-text"></span>
+          <span class="hero__typing-cursor" aria-hidden="true"></span>
+        </div>
+        <div class="hero__ctas">
+          <a href="#projects" class="btn-primary">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></svg>
+            View My Work
+          </a>
+          <a href="#contact" class="btn-secondary">
+            Let's Connect
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12,5 19,12 12,19"/></svg>
+          </a>
+        </div>
+      </div>
+      <div class="hero__profile-float" aria-hidden="true">
+        <img src="assets/images/profile-passport.jpg" alt="" width="280" height="373"/>
+      </div>
+      <div class="hero__scroll-hint" aria-hidden="true">
+        <div class="hero__scroll-line"></div>
+        <span class="hero__scroll-text">Scroll</span>
+      </div>
+    </section>
+
+    <!-- ═══════════════ MARQUEE ═══════════════ -->
+    <div class="marquee-section" aria-hidden="true">
+      <div class="marquee-track">
+        <span class="marquee-item">Finance Intern</span>
+        <span class="marquee-item">MMS Student @ JBIMS</span>
+        <span class="marquee-item">B.E. CS Graduate</span>
+        <span class="marquee-item">BFSI Analytics</span>
+        <span class="marquee-item">Power BI</span>
+        <span class="marquee-item">Capital Markets</span>
+        <span class="marquee-item">Data Analytics</span>
+        <span class="marquee-item">Research Published</span>
+        <span class="marquee-item">FinTech</span>
+        <span class="marquee-item">Java Full Stack</span>
+        <span class="marquee-item">Finance Intern</span>
+        <span class="marquee-item">MMS Student @ JBIMS</span>
+        <span class="marquee-item">B.E. CS Graduate</span>
+        <span class="marquee-item">BFSI Analytics</span>
+        <span class="marquee-item">Power BI</span>
+        <span class="marquee-item">Capital Markets</span>
+        <span class="marquee-item">Data Analytics</span>
+        <span class="marquee-item">Research Published</span>
+        <span class="marquee-item">FinTech</span>
+        <span class="marquee-item">Java Full Stack</span>
+      </div>
+    </div>
+
+    <!-- ═══════════════ ABOUT ═══════════════ -->
+    <section id="about" class="section" aria-label="About Himanshu Attarde">
+      <div class="container">
+        <div class="about__grid">
+
+          <!-- Photo col -->
+          <div class="about__photo-wrap reveal">
+            <div class="about__photo-frame">
+              <img src="assets/images/profile-passport.jpg"
+                   alt="Himanshu Attarde — MBA Finance at JBIMS Mumbai"
+                   width="480" height="600" loading="lazy"/>
+            </div>
+            <div class="about__photo-accent" aria-hidden="true"></div>
+            <div class="about__tag" aria-label="MH-CET Rank 14">
+              <span class="about__tag-value">#14</span>
+              <span class="about__tag-label">MH-CET Rank</span>
+            </div>
+            <div class="about__jbims-badge reveal reveal-delay-2">
+              <img src="assets/images/profile-main.jpg"
+                   alt="Himanshu at JBIMS Mumbai"
+                   width="54" height="54" loading="lazy"/>
+              <span>JBIMS Mumbai</span>
+            </div>
+          </div>
+
+          <!-- Text col -->
+          <div class="about__text">
+            <p class="section-eyebrow reveal">About Me</p>
+            <h2 class="section-title reveal reveal-delay-1">Analytical<br/><span>by Nature.</span></h2>
+
+            <p class="reveal reveal-delay-2">
+              I began my journey as a <span class="about__highlight">Computer Science engineer at MMIT Pune</span>,
+              where I built a strong foundation in analytical thinking, full-stack development, data structures,
+              and applied technology. Graduating with an 8.34 CGPA, I realised that technology's true power
+              lies not just in building systems — but in understanding the
+              <span class="about__highlight">financial and strategic forces</span> that drive them.
+            </p>
+            <p class="reveal reveal-delay-3">
+              That conviction led me to crack the Maharashtra CET with a
+              <span class="about__highlight">State Rank of 14 among 129,000+ aspirants</span>, earning my
+              place at Jamnalal Bajaj Institute of Management Studies (JBIMS) — one of India's most
+              prestigious management institutions. I specialise in
+              <span class="about__highlight">Finance</span>, leveraging my quantitative and computational
+              background to approach capital markets, investment analysis, and BFSI strategy with an
+              edge most management students don't have.
+            </p>
+            <p class="reveal reveal-delay-4">
+              My mission: become a finance professional who speaks both the language of
+              <span class="about__highlight">capital markets</span> and
+              <span class="about__highlight">data</span> — bringing the rigour of an engineer and the
+              strategic lens of an MBA to every challenge I take on.
+            </p>
+
+            <div class="stats-grid">
+              <div class="stat-card reveal reveal-delay-1">
+                <div class="stat-number" data-count="2" data-suffix="">2</div>
+                <div class="stat-label">Internships Completed</div>
+              </div>
+              <div class="stat-card reveal reveal-delay-2">
+                <div class="stat-number" data-count="14" data-prefix="#">#14</div>
+                <div class="stat-label">MH-CET State Rank</div>
+              </div>
+              <div class="stat-card reveal reveal-delay-3">
+                <div class="stat-number" data-count="1" data-suffix="">1</div>
+                <div class="stat-label">Research Paper Published</div>
+              </div>
+              <div class="stat-card reveal reveal-delay-4">
+                <div class="stat-number" data-count="10" data-suffix="+">10+</div>
+                <div class="stat-label">Certifications Earned</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════ SERVICES ═══════════════ -->
+    <section id="services" class="section" aria-label="Skills and capabilities">
+      <div class="container">
+        <p class="section-eyebrow reveal">What I Bring</p>
+        <h2 class="section-title reveal reveal-delay-1">Skills &<br/><span>Capabilities.</span></h2>
+        <p class="section-subtitle reveal reveal-delay-2">
+          A rare blend of engineering rigour and financial acumen — built across four years
+          of CS engineering and MBA finance specialisation at JBIMS.
+        </p>
+        <div class="services__grid">
+
+          <article class="service-card reveal reveal-delay-1">
+            <span class="service-card__num" aria-hidden="true">01</span>
+            <span class="service-card__icon" role="img" aria-label="BFSI Analytics">📊</span>
+            <h3 class="service-card__title">BFSI Analytics &amp; Research</h3>
+            <p class="service-card__desc">Financial and business data analysis for the BFSI sector — valuation, lending book analysis, and investment research backed by real NBFC internship experience handling 80,000+ row datasets.</p>
+          </article>
+
+          <article class="service-card reveal reveal-delay-2">
+            <span class="service-card__num" aria-hidden="true">02</span>
+            <span class="service-card__icon" role="img" aria-label="Power BI">📈</span>
+            <h3 class="service-card__title">Power BI Dashboard Development</h3>
+            <p class="service-card__desc">End-to-end Power BI design and optimization — built systems processing 22+ lakh rows of BFSI data into executive-level dashboards for real business intelligence decisions.</p>
+          </article>
+
+          <article class="service-card reveal reveal-delay-3">
+            <span class="service-card__num" aria-hidden="true">03</span>
+            <span class="service-card__icon" role="img" aria-label="AI Automation">🤖</span>
+            <h3 class="service-card__title">AI-Assisted Business Automation</h3>
+            <p class="service-card__desc">Designing AI-powered automation solutions for business workflows — from automated financial reporting generation to intelligent data pipeline orchestration and process re-engineering.</p>
+          </article>
+
+          <article class="service-card reveal reveal-delay-4">
+            <span class="service-card__num" aria-hidden="true">04</span>
+            <span class="service-card__icon" role="img" aria-label="FinTech">💹</span>
+            <h3 class="service-card__title">FinTech &amp; Capital Markets</h3>
+            <p class="service-card__desc">Capital markets analysis, FinTech solution design, and business intelligence systems — bridging engineering precision with MBA-level strategic finance and investment thinking.</p>
+          </article>
+
+          <article class="service-card reveal reveal-delay-5">
+            <span class="service-card__num" aria-hidden="true">05</span>
+            <span class="service-card__icon" role="img" aria-label="Technology Consulting">🧠</span>
+            <h3 class="service-card__title">Technology Consulting</h3>
+            <p class="service-card__desc">Advising businesses on workflow automation, digital transformation, and tech-driven operational improvements — Excel automation, SQL pipelines, and structured process redesign.</p>
+          </article>
+
+          <article class="service-card reveal reveal-delay-1">
+            <span class="service-card__num" aria-hidden="true">06</span>
+            <span class="service-card__icon" role="img" aria-label="Web Development">💻</span>
+            <h3 class="service-card__title">Web Development &amp; Prototyping</h3>
+            <p class="service-card__desc">Building responsive digital products from portfolio sites to full-stack applications — with Java, HTML, CSS, JavaScript, and modern UI/UX best practices.</p>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════ TIMELINE ═══════════════ -->
+    <section id="timeline" class="section" aria-label="Career and education journey">
+      <div class="container">
+        <p class="section-eyebrow reveal" style="justify-content:center;">My Journey</p>
+        <h2 class="section-title reveal reveal-delay-1" style="text-align:center;">The Path<br/><span>So Far.</span></h2>
+
+        <div class="timeline__inner" style="margin-top:var(--space-xl);">
+          <div class="timeline__line" aria-hidden="true"></div>
+
+          <div class="timeline__item reveal">
+            <div class="timeline__content">
+              <span class="timeline__year">2018</span>
+              <h3 class="timeline__title">The Turning Point</h3>
+              <p class="timeline__desc">A setback in 10th CBSE became the defining moment — the start of a deliberate journey toward discipline, consistency, and long-term ambition.</p>
+            </div>
+            <div class="timeline__dot"><div class="timeline__dot-inner"></div></div>
+            <div class="timeline__empty"></div>
+          </div>
+
+          <div class="timeline__item reveal reveal-delay-1">
+            <div class="timeline__empty"></div>
+            <div class="timeline__dot"><div class="timeline__dot-inner"></div></div>
+            <div class="timeline__content">
+              <span class="timeline__year">2018 – 2020</span>
+              <h3 class="timeline__title">Army College — Discipline &amp; Leadership</h3>
+              <p class="timeline__desc">Joined Army college, building unshakeable discipline, leadership character, and the consistency that turned academic performance around completely.</p>
+            </div>
+          </div>
+
+          <div class="timeline__item reveal">
+            <div class="timeline__content">
+              <span class="timeline__year">2020 – 2024</span>
+              <h3 class="timeline__title">B.E. Computer Science — MMIT Pune</h3>
+              <p class="timeline__desc">Pursued engineering at SPPU-affiliated MMIT, graduating with 8.34 CGPA. Developed deep interest in technology, AI, finance, and FinTech systems.</p>
+            </div>
+            <div class="timeline__dot"><div class="timeline__dot-inner"></div></div>
+            <div class="timeline__empty"></div>
+          </div>
+
+          <div class="timeline__item reveal reveal-delay-1">
+            <div class="timeline__empty"></div>
+            <div class="timeline__dot"><div class="timeline__dot-inner"></div></div>
+            <div class="timeline__content">
+              <span class="timeline__year">Apr 2024</span>
+              <h3 class="timeline__title">Research Paper Published</h3>
+              <p class="timeline__desc">Published at the International Conference on Recent Trends and Advancements in Computing Technologies — the Interior Designing Application became peer-reviewed research.</p>
+            </div>
+          </div>
+
+          <div class="timeline__item reveal">
+            <div class="timeline__content">
+              <span class="timeline__year">Jun – Dec 2024</span>
+              <h3 class="timeline__title">Technical Intern — Vaishnavi Computers</h3>
+              <p class="timeline__desc">Delivered technical support to 150+ clients on-site and remotely. Improved installation efficiency by 20% and built a new inventory accountability system.</p>
+            </div>
+            <div class="timeline__dot"><div class="timeline__dot-inner"></div></div>
+            <div class="timeline__empty"></div>
+          </div>
+
+          <div class="timeline__item reveal reveal-delay-1">
+            <div class="timeline__empty"></div>
+            <div class="timeline__dot"><div class="timeline__dot-inner"></div></div>
+            <div class="timeline__content">
+              <span class="timeline__year">2025</span>
+              <h3 class="timeline__title">MH-CET Rank #14 → JBIMS Mumbai</h3>
+              <p class="timeline__desc">Cracked Maharashtra CET with State Rank 14 among 129,000+ aspirants. Secured MBA seat at JBIMS — one of India's most prestigious management institutions.</p>
+            </div>
+          </div>
+
+          <div class="timeline__item reveal">
+            <div class="timeline__content">
+              <span class="timeline__year">Apr – Jun 2025</span>
+              <h3 class="timeline__title">Finance Intern — Moneyboxx Finance</h3>
+              <p class="timeline__desc">Built BFSI analytics systems, Power BI dashboards, and loan book simulators — working with 80,000+ row lending datasets and 22+ lakh row financial systems at a real NBFC.</p>
+            </div>
+            <div class="timeline__dot"><div class="timeline__dot-inner"></div></div>
+            <div class="timeline__empty"></div>
+          </div>
+
+          <div class="timeline__item reveal reveal-delay-1">
+            <div class="timeline__empty"></div>
+            <div class="timeline__dot"><div class="timeline__dot-inner"></div></div>
+            <div class="timeline__content">
+              <span class="timeline__year">2025 →</span>
+              <h3 class="timeline__title">MBA Finance @ JBIMS · Building What's Next</h3>
+              <p class="timeline__desc">Currently specialising in Finance — combining engineering rigour, BFSI analytics experience, and MBA strategy to build scalable business impact through technology.</p>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════ PROJECTS ═══════════════ -->
+    <section id="projects" class="section" aria-label="Projects and work">
+      <div class="container">
+        <p class="section-eyebrow reveal">Selected Work</p>
+        <h2 class="section-title reveal reveal-delay-1">Projects &<br/><span>Case Studies.</span></h2>
+        <p class="section-subtitle reveal reveal-delay-2">
+          BFSI analytics systems, finance internship projects, and engineering work — from real NBFC datasets to published research.
+        </p>
+        <div class="projects__grid">
+
+          <article class="project-card reveal reveal-delay-1">
+            <div class="project-card__thumb">
+              <img src="assets/images/project-loanbook.svg" alt="Loan Book Allocation Simulator" width="600" height="338" loading="lazy"/>
+            </div>
+            <div class="project-card__body">
+              <div class="project-card__badges">
+                <span class="badge badge--accent">🏆 Moneyboxx Finance</span>
+                <span class="badge badge--blue">BFSI</span>
+              </div>
+              <h3 class="project-card__title">Loan Book Allocation Simulator</h3>
+              <p class="project-card__desc">Dynamic simulation engine for NBFC lending optimization — modelling allocation scenarios across 80,000+ rows of real lending data to maximise portfolio yield and manage risk exposure.</p>
+              <div class="project-card__footer">
+                <div class="project-card__tags">
+                  <span class="tag">Excel</span><span class="tag">NBFC</span><span class="tag">Risk Model</span><span class="tag">MSME</span>
+                </div>
+                <a href="#contact" class="project-card__link">Case Study <svg viewBox="0 0 24 24"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12,5 19,12 12,19"/></svg></a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card reveal reveal-delay-2">
+            <div class="project-card__thumb">
+              <img src="assets/images/project-powerbi.svg" alt="Power BI BFSI Analytics Dashboard" width="600" height="338" loading="lazy"/>
+            </div>
+            <div class="project-card__body">
+              <div class="project-card__badges">
+                <span class="badge badge--accent">Featured</span>
+                <span class="badge badge--green">Analytics</span>
+              </div>
+              <h3 class="project-card__title">Power BI BFSI Analytics System</h3>
+              <p class="project-card__desc">Power BI analytics system processing 22+ lakh rows of BFSI data into executive-level dashboards for real-time business intelligence and financial decision support.</p>
+              <div class="project-card__footer">
+                <div class="project-card__tags">
+                  <span class="tag">Power BI</span><span class="tag">DAX</span><span class="tag">22L+ Rows</span>
+                </div>
+                <a href="#contact" class="project-card__link">Case Study <svg viewBox="0 0 24 24"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12,5 19,12 12,19"/></svg></a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card reveal reveal-delay-3">
+            <div class="project-card__thumb">
+              <img src="assets/images/project-mahindra.jpg" alt="Mahindra Lifespaces VR Real Estate" width="600" height="338" loading="lazy"/>
+            </div>
+            <div class="project-card__body">
+              <div class="project-card__badges">
+                <span class="badge badge--blue">Strategy</span>
+                <span class="badge badge--accent">Real Estate</span>
+              </div>
+              <h3 class="project-card__title">Mahindra Lifespaces — Real Estate Redefined</h3>
+              <p class="project-card__desc">Strategic business case for integrating VR/AR technology into Mahindra Lifespaces' residential sales pipeline — projecting measurable gains in engagement and conversion.</p>
+              <div class="project-card__footer">
+                <div class="project-card__tags">
+                  <span class="tag">VR Strategy</span><span class="tag">Real Estate</span><span class="tag">Business Case</span>
+                </div>
+                <a href="#contact" class="project-card__link">Case Study <svg viewBox="0 0 24 24"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12,5 19,12 12,19"/></svg></a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card reveal reveal-delay-4">
+            <div class="project-card__thumb">
+              <img src="assets/images/project-interior.svg" alt="Interior Designing Application" width="600" height="338" loading="lazy"/>
+            </div>
+            <div class="project-card__body">
+              <div class="project-card__badges">
+                <span class="badge badge--blue">📄 Research Published</span>
+                <span class="badge badge--green">Software</span>
+              </div>
+              <h3 class="project-card__title">Interior Designing App + Research Paper</h3>
+              <p class="project-card__desc">Full lifecycle software managing 200+ layout configurations with 30% efficiency gain. Published at International Conference on Computing Technologies, April 2024.</p>
+              <div class="project-card__footer">
+                <div class="project-card__tags">
+                  <span class="tag">Full Lifecycle</span><span class="tag">Research</span><span class="tag">200+ Layouts</span>
+                </div>
+                <a href="#contact" class="project-card__link">View Paper <svg viewBox="0 0 24 24"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12,5 19,12 12,19"/></svg></a>
+              </div>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════ CONTACT ═══════════════ -->
+    <section id="contact" class="section" aria-label="Contact">
+      <div class="container">
+        <p class="section-eyebrow reveal" style="justify-content:center;">Get In Touch</p>
+        <h2 class="section-title reveal reveal-delay-1" style="text-align:center;">Let's Build<br/><span>Something.</span></h2>
+        <p class="section-subtitle reveal reveal-delay-2" style="text-align:center;margin-inline:auto;">
+          Open to finance internships, management consulting opportunities,
+          technical collaborations, and research projects.
+        </p>
+        <div class="contact__cta-wrap">
+          <a href="mailto:himanshuattarde1@gmail.com" class="contact__email reveal reveal-delay-3">
+            himanshuattarde1@gmail.com
+          </a>
+          <p class="reveal reveal-delay-3" style="font-family:var(--font-mono);font-size:var(--fs-label);letter-spacing:0.2em;color:var(--clr-text-muted);text-transform:uppercase;text-align:center;margin-bottom:var(--space-md);">
+            or find me on
+          </p>
+          <nav class="socials-grid reveal reveal-delay-4" aria-label="Social media links">
+
+            <a href="https://www.linkedin.com/in/himanshu-attarde-2b2388123" target="_blank" rel="noopener noreferrer" class="social-link">
+              <svg viewBox="0 0 24 24"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+              LinkedIn
+            </a>
+
+            <a href="https://github.com/him-19" target="_blank" rel="noopener noreferrer" class="social-link">
+              <svg viewBox="0 0 24 24"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
+              GitHub
+            </a>
+
+            <a href="#" class="social-link" style="opacity:0.35;pointer-events:none;" aria-label="Twitter (coming soon)">
+              <svg viewBox="0 0 24 24"><path d="M4 4l16 16M4 20L20 4"/></svg>
+              Twitter
+            </a>
+
+            <a href="#" class="social-link" style="opacity:0.35;pointer-events:none;" aria-label="Instagram (coming soon)">
+              <svg viewBox="0 0 24 24"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="0.5" fill="currentColor"/></svg>
+              Instagram
+            </a>
+
+          </nav>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer role="contentinfo">
+    <div class="container footer__inner">
+      <p class="footer__copy">© <span id="footer-year">2025</span> <span>Himanshu Attarde</span>. All rights reserved.</p>
+      <p class="footer__location">
+        <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+        Jalgaon → Mumbai, Maharashtra
+      </p>
+    </div>
+  </footer>
+
+  <!-- SCRIPTS -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+  <script src="js/preloader.js"></script>
+  <script src="js/cursor.js"></script>
+  <script src="js/three-scene.js"></script>
+  <script src="js/animations.js"></script>
+  <script src="js/main.js"></script>
+
+</body>
+</html>
